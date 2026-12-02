@@ -20,6 +20,7 @@
 | [1188-brace-expansion-ii](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1188-brace-expansion-ii) |
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1208-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -40,6 +41,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0128-longest-consecutive-sequence](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [1188-brace-expansion-ii](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
@@ -97,6 +99,7 @@
 | [0485-max-consecutive-ones](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0485-max-consecutive-ones) |
 | [0864-image-overlap](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0864-image-overlap) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
@@ -201,6 +204,7 @@
 | [0098-validate-binary-search-tree](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 ## Binary Lifting
@@ -227,6 +231,7 @@
 |  |
 | ------- |
 | [1188-brace-expansion-ii](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -287,6 +292,7 @@
 | [0088-merge-sorted-array](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0088-merge-sorted-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1188-brace-expansion-ii](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2833-count-zero-request-servers](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2833-count-zero-request-servers) |
@@ -366,6 +372,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0128-longest-consecutive-sequence) |
+| [1308-smallest-string-with-swaps](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1308-smallest-string-with-swaps) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
