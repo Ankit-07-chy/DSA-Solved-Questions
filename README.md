@@ -26,6 +26,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
+| [4264-first-matching-character-from-both-ends](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/4264-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [0189-rotate-array](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/0189-rotate-array) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [4264-first-matching-character-from-both-ends](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/4264-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
