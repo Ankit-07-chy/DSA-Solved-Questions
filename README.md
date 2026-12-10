@@ -46,6 +46,7 @@
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
+| [2388-replace-elements-in-an-array](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2388-replace-elements-in-an-array) |
 | [2833-count-zero-request-servers](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2833-count-zero-request-servers) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -107,6 +108,7 @@
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
+| [2388-replace-elements-in-an-array](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2388-replace-elements-in-an-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2833-count-zero-request-servers](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2833-count-zero-request-servers) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2844-sum-of-squares-of-special-elements) |
@@ -313,6 +315,7 @@
 |  |
 | ------- |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2271-rearrange-array-elements-by-sign) |
+| [2388-replace-elements-in-an-array](https://github.com/Ankit-07-chy/DSA-Solved-Questions/tree/master/2388-replace-elements-in-an-array) |
 ## Database
 |  |
 | ------- |
